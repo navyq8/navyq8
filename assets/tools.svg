@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="579" height="32" viewBox="0 0 579 32" role="img" aria-label="Python, JavaScript, C++, Arduino, Three.js, Git">
+<g transform="translate(0 0)"><rect width="91" height="32" rx="6" fill="#17181b"/><circle cx="14" cy="16" r="4" fill="#ffcf52"/><text x="26" y="21" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="600" fill="#f5f6f9">Python</text></g>
+<g transform="translate(98 0)"><rect width="120" height="32" rx="6" fill="#17181b"/><circle cx="14" cy="16" r="4" fill="#f3da49"/><text x="26" y="21" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="600" fill="#f5f6f9">JavaScript</text></g>
+<g transform="translate(225 0)"><rect width="70" height="32" rx="6" fill="#17181b"/><circle cx="14" cy="16" r="4" fill="#69aaff"/><text x="26" y="21" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="600" fill="#f5f6f9">C++</text></g>
+<g transform="translate(302 0)"><rect width="99" height="32" rx="6" fill="#17181b"/><circle cx="14" cy="16" r="4" fill="#37d6c4"/><text x="26" y="21" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="600" fill="#f5f6f9">Arduino</text></g>
+<g transform="translate(408 0)"><rect width="99" height="32" rx="6" fill="#17181b"/><circle cx="14" cy="16" r="4" fill="#f3f3f3"/><text x="26" y="21" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="600" fill="#f5f6f9">Three.js</text></g>
+<g transform="translate(514 0)"><rect width="65" height="32" rx="6" fill="#17181b"/><circle cx="14" cy="16" r="4" fill="#ff7841"/><text x="26" y="21" font-family="DejaVu Sans,Arial,sans-serif" font-size="14" font-weight="600" fill="#f5f6f9">Git</text></g>
+</svg>
