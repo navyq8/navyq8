@@ -3,9 +3,9 @@
   <img src="assets/selected-work.gif" alt="Ali Alqattan, computer engineering student in Kuwait. Animated portfolio featuring an EMG armband, a bank card, a camera lens and a processor." width="100%">
 </picture>
 
-I study computer engineering at the **American University of the Middle East** in Kuwait. My graduation project uses forearm muscle signals to control a simulated hand. I’m especially interested in what happens when someone takes the sensor off and puts it back on.
+[**Try all eight demos in your browser**](https://navyq8.github.io/navyq8/Engineering-Lab.html) · [Project guide](https://github.com/users/navyq8/projects/1/views/1) · [Offline version](https://github.com/navyq8/navyq8/raw/refs/heads/main/Engineering-Lab.html) · [Kaggle](https://www.kaggle.com/navyq8)
 
-[**Download eight interactive demos**](https://github.com/navyq8/navyq8/raw/refs/heads/main/Engineering-Lab.html) · [Kaggle](https://www.kaggle.com/navyq8)
+I study computer engineering at the **American University of the Middle East** in Kuwait. My graduation project uses forearm muscle signals to control a simulated hand. I’m especially interested in what happens when someone takes the sensor off and puts it back on.
 
 ## Start with the armband
 
